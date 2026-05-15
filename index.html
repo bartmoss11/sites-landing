@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сайты на заказ</title>
+  <meta name="description" content="Делаю сайты с нуля. Лендинги, многостраничники, редизайн. Быстро, чисто, под ваши задачи." />
+  <meta property="og:title" content="Сайты на заказ" />
+  <meta property="og:description" content="Делаю сайты с нуля. Лендинги, многостраничники, редизайн. Быстро, чисто, под ваши задачи." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-trail" class="cursor-trail"></div>
+
+  <!-- Global ASCII background canvas -->
+  <canvas id="bg-canvas" class="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo" data-text="◈ WEB">◈ WEB</a>
+      <div class="nav-links">
+        <a href="#services" class="nav-link">УСЛУГИ</a>
+        <span class="nav-dot">·</span>
+        <a href="#why" class="nav-link">ПОДХОД</a>
+        <span class="nav-dot">·</span>
+        <a href="#process" class="nav-link">ПРОЦЕСС</a>
+        <span class="nav-dot">·</span>
+        <a href="#contact" class="nav-link">СВЯЗАТЬСЯ</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="section hero-section">
+      <canvas id="hero-canvas" class="hero-canvas"></canvas>
+      <div class="hero-content">
+        <div class="hero-badge">[ разработка сайтов ]</div>
+        <h1 id="hero-title" class="hero-title">
+          <span class="hero-line">управляйте бизнесом</span>
+          <span class="hero-line accent">сайт оставьте нам</span>
+        </h1>
+        <a href="https://t.me/bartmss" target="_blank" class="cta-btn" id="hero-cta">
+          <span class="btn-border-top"></span>
+          <span class="btn-text">обсудить проект →</span>
+          <span class="btn-border-bottom"></span>
+        </a>
+      </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section services-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-num">01</span>
+          <h2 class="section-title" data-typewriter="формат работы">формат работы</h2>
+        </div>
+        <div class="services-list">
+          <div class="service-item" data-reveal>
+            <div class="service-line"><canvas class="line-canvas" width="200" height="2"></canvas></div>
+            <div class="service-body">
+              <div class="service-num accent">01</div>
+              <div class="service-info">
+                <h3 class="service-name">ЛЕНДИНГИ</h3>
+                <p class="service-desc">одностраничные сайты под продукт, услугу или мероприятие. быстро, красиво, работает на любом устройстве.</p>
+              </div>
+            </div>
+          </div>
+          <div class="service-item" data-reveal>
+            <div class="service-line"><canvas class="line-canvas" width="200" height="2"></canvas></div>
+            <div class="service-body">
+              <div class="service-num accent">02</div>
+              <div class="service-info">
+                <h3 class="service-name">МНОГОСТРАНИЧНЫЕ САЙТЫ</h3>
+                <p class="service-desc">для бизнеса, студии, агентства. всё что сложнее одной страницы. структура, навигация, контент, всё продумано.</p>
+              </div>
+            </div>
+          </div>
+          <div class="service-item" data-reveal>
+            <div class="service-line"><canvas class="line-canvas" width="200" height="2"></canvas></div>
+            <div class="service-body">
+              <div class="service-num accent">03</div>
+              <div class="service-info">
+                <h3 class="service-name">РЕДИЗАЙН</h3>
+                <p class="service-desc">ваш текущий сайт устарел? переделаю с нуля или обновлю то что есть. новый вид, тот же домен.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY ME -->
+    <section id="why" class="section why-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-num">02</span>
+          <h2 class="section-title" data-typewriter="принципы">принципы</h2>
+        </div>
+        <div class="cards-grid">
+          <div class="card" data-scramble>
+            <pre class="card-icon">
+  ·─────·
+  │ [●] │
+  ·──┬──·
+     │</pre>
+            <h3 class="card-title">фокус</h3>
+            <p class="card-desc">веду 2-3 проекта одновременно. ваш сайт получает полное внимание, а не ставится в очередь.</p>
+          </div>
+          <div class="card" data-scramble>
+            <pre class="card-icon">
+   >>
+  >>>>
+   >>
+  >>>></pre>
+            <h3 class="card-title">быстро</h3>
+            <p class="card-desc">от 3 дней до готового сайта. никаких согласований и лишних звеньев.</p>
+          </div>
+          <div class="card" data-scramble>
+            <pre class="card-icon">
+  ┌────┐
+  │ $$ │
+  │    │
+  └────┘</pre>
+            <h3 class="card-title">по делу</h3>
+            <p class="card-desc">конкретная цена, конкретный срок. вы платите за сайт, а не за офис.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section process-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-num">03</span>
+          <h2 class="section-title" data-typewriter="процесс">процесс</h2>
+        </div>
+        <div class="process-list">
+          <div class="process-step" data-reveal>
+            <div class="step-num accent">01</div>
+            <div class="step-connector">
+              <div class="step-line-v"></div>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title" data-typewriter-on-reveal>БРИФ</h3>
+              <p class="step-desc">вы описываете задачу и цель. обсуждаем формат, сроки, бюджет. без воды.</p>
+            </div>
+          </div>
+          <div class="process-step" data-reveal>
+            <div class="step-num accent">02</div>
+            <div class="step-connector">
+              <div class="step-line-v"></div>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title" data-typewriter-on-reveal>РАЗРАБОТКА</h3>
+              <p class="step-desc">делаю сайт. показываю промежуточные результаты в процессе, вы видите как всё выглядит.</p>
+            </div>
+          </div>
+          <div class="process-step" data-reveal>
+            <div class="step-num accent">03</div>
+            <div class="step-connector">
+              <div class="step-line-v"></div>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title" data-typewriter-on-reveal>ПРАВКИ</h3>
+              <p class="step-desc">смотрите результат, говорите что поменять. правлю до тех пор пока вам не понравится.</p>
+            </div>
+          </div>
+          <div class="process-step" data-reveal>
+            <div class="step-num accent">04</div>
+            <div class="step-connector"></div>
+            <div class="step-body">
+              <h3 class="step-title" data-typewriter-on-reveal>ЗАПУСК</h3>
+              <p class="step-desc">сайт готов. передаю все файлы. если нужно, помогу с доменом и хостингом.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASCII TORUS (scroll-driven) -->
+    <section class="section torus-section" id="torus-wrap">
+      <div class="torus-inner">
+        <canvas id="torus-canvas" class="torus-canvas"></canvas>
+        <div class="torus-hint">[ прокручивайте ↓ ]</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <canvas id="rain-canvas" class="rain-canvas"></canvas>
+      <div class="contact-inner">
+        <h2 class="contact-title" data-typewriter="свяжитесь с нами">свяжитесь с нами</h2>
+        <p class="contact-sub">напишите в телеграм. обсудим проект и сроки.</p>
+        <a href="https://t.me/bartmss" target="_blank" class="tg-btn" id="tg-btn">
+          <span class="tg-btn-frame">
+            <span class="tg-top">┌──────────────────────────────────────┐</span>
+            <span class="tg-mid">│  ✦ написать в telegram  →            │</span>
+            <span class="tg-bot">└──────────────────────────────────────┘</span>
+          </span>
+        </a>
+      </div>
+      <footer class="footer">
+        <span class="footer-copy">© 2025</span>
+        <span class="footer-ascii">··············································</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
